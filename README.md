@@ -2,8 +2,6 @@
 
 A 2D dye and velocity solver in a single HTML file. It follows Jos Stam's stable-fluid method: velocity is diffused, projected to stay divergence-free (incompressible), then advected through itself by tracing each grid cell backwards along the flow. Three dye channels ride that same velocity field, which is how the ink swirls, folds, and mixes without ever blowing up numerically.
 
-Play: https://shimrana00-ux.github.io/fluid-dynamics/
-
 ![Fluid Dynamics Simulation demo](demo.svg)
 
 ## Playing with it
@@ -24,7 +22,5 @@ Play: https://shimrana00-ux.github.io/fluid-dynamics/
 The solver runs on a 120 × 72 grid and is upscaled with smoothing, which keeps it fast while looking soft and liquid.
 
 ## Running it locally
-
-Open `index.html` in any browser. Single file, no dependencies.
 
 Built by Shimran Alam.
